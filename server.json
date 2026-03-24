@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Guardrail-MCP/tl-mcp",
+  "description": "Guardrail tools for safer AI workflows (policy / safety checks).",
+  "repository": {
+    "url": "https://github.com/Guardrail-MCP/tl-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.code.aitrafficlight.com",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token for authentication",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
